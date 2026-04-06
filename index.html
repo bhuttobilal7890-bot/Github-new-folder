@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Book Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+/* Navbar */
+nav{
+    background:#111;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Banner */
+.banner{
+    height:70vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba");
+    background-size:cover;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:50px;
+}
+
+.banner button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    background:#00bcd4;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+/* Categories */
+.categories{
+    padding:40px;
+    text-align:center;
+}
+
+.cat-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+}
+
+.cat{
+    background:#eee;
+    padding:20px;
+    border-radius:10px;
+    width:150px;
+}
+
+/* Books Grid */
+.books{
+    padding:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    border:1px solid #ddd;
+    padding:10px;
+    border-radius:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.price{
+    color:#00bcd4;
+    margin:10px 0;
+}
+
+.btn{
+    background:#00bcd4;
+    color:white;
+    padding:8px 15px;
+    border:none;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>📚 MyBooks</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+<!-- Banner -->
+<section class="banner">
+    <h1>Discover Your Next Book</h1>
+    <p>Best collection at lowest price</p>
+    <button>Shop Now</button>
+</section>
+
+<!-- Categories -->
+<section class="categories">
+    <h2>Categories</h2>
+    <div class="cat-box">
+        <div class="cat">📖 Story</div>
+        <div class="cat">💻 Tech</div>
+        <div class="cat">📘 Education</div>
+    </div>
+</section>
+
+<!-- Books -->
+<section class="books">
+    <h2>Latest Books</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4">
+            <h3>JavaScript Guide</h3>
+            <p class="price">$20</p>
+            <button class="btn">Buy</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353">
+            <h3>Python Basics</h3>
+            <p class="price">$18</p>
+            <button class="btn">Buy</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d">
+            <h3>CSS Design</h3>
+            <p class="price">$15</p>
+            <button class="btn">Buy</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 MyBooks | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
